@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@next/third-parties':
         specifier: ^15.5.29
-        version: 15.5.29(next@16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+        version: 15.5.29(next@16.6.0-canary.25(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
       '@shikijs/transformers':
         specifier: ^1.22.2
         version: 1.22.2
@@ -18,11 +18,11 @@ importers:
         specifier: ^4.24.0
         version: 4.24.0
       instantsearch.js:
-        specifier: ^4.116.0
-        version: 4.116.0(algoliasearch@4.24.0)
+        specifier: ^5.0.0
+        version: 5.0.0(algoliasearch@4.24.0)
       next:
         specifier: canary
-        version: 16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: 16.6.0-canary.25(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react:
         specifier: ^18.3.1
         version: 18.3.1
@@ -30,11 +30,11 @@ importers:
         specifier: ^18.3.1
         version: 18.3.1(react@18.3.1)
       react-instantsearch:
-        specifier: ^7.55.1
-        version: 7.55.1(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        specifier: ^8.0.0
+        version: 8.0.0(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-instantsearch-nextjs:
-        specifier: ^0.3.21
-        version: 0.3.21(next@16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-instantsearch@7.55.1(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+        specifier: ^2.0.0
+        version: 2.0.0(algoliasearch@4.24.0)(next@16.6.0-canary.25(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-instantsearch@8.0.0(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       server-only:
         specifier: ^0.0.1
         version: 0.0.1
@@ -101,9 +101,6 @@ packages:
 
   '@algolia/client-search@4.24.0':
     resolution: {integrity: sha512-uRW6EpNapmLAD0mW47OXqTP8eiIx5F6qN9/x/7HHO6owL3N1IXqydGwW5nhDFBrV+ldouro2W1VX3XlcUXEFCA==}
-
-  '@algolia/events@4.0.1':
-    resolution: {integrity: sha512-FQzvOCgoFXAbf5Y6mYozw2aj5KCJoA3m4heImceldzPSMbdyS4atVjJzXKMsfX3wnZTFYwkkt8/z8UesLHlSBQ==}
 
   '@algolia/logger-common@4.24.0':
     resolution: {integrity: sha512-LLUNjkahj9KtKYrQhFKCzMx0BY3RnNP4FEtO+sBybCjJ73E8jNdaKJ/Dd8A/VA4imVHP5tADZ8pn5B8Ga/wTMA==}
@@ -361,8 +358,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.9':
     resolution: {integrity: sha512-3Belt6tdc8bPgAtbcmdtNJlirVoTmEb5e2gC94PnkwEW9jI6CAHUeoG85tjWP5WquqfavoMtMwiG4P926ZKKuQ==}
 
-  '@next/env@16.6.0-canary.9':
-    resolution: {integrity: sha512-O+Rl12oraS3ti/jff58Sx+5QBaHz+LATsg1idcNl1+cM8uCR1Vk1uq9WCy6MJmMu/fLTrr0cIZLcbSIY/Y8FSQ==}
+  '@next/env@16.6.0-canary.25':
+    resolution: {integrity: sha512-GOf1F8EROQajrFsdwk+3uuGwlqJP2x4ooYa1+Y8TkQbjL9t5rQKi+3yboMHmNzI9lYSrO3eZ5fbk5klTSNih9g==}
 
   '@next/safe-image-optimization-darwin-arm64@0.0.5':
     resolution: {integrity: sha512-eLmNqQUXb15/Rxdax/VJAgumutFqlSs5pcWYFYv/34UXaI9uTaguhBcPCkSlJWzrpmtLhDWR/iF86efmmcglJA==}
@@ -426,50 +423,50 @@ packages:
       '@next/safe-image-optimization-wasm32':
         optional: true
 
-  '@next/swc-darwin-arm64@16.6.0-canary.9':
-    resolution: {integrity: sha512-NbYCNwN+l2wLfq8d91Uw3kqgWVqaNp+XBTN2x3bFfidP1sgbT9YwldOe9DuIzIm1+TsgtIT2lN6nkWK6xivhjA==}
+  '@next/swc-darwin-arm64@16.6.0-canary.25':
+    resolution: {integrity: sha512-eAxRx+GfErh3NWkDJyC1+e/D32RkEvTs9kAdpvZ5QAyy4v6Welfx4ZY4+GGTbCsLVuqc6Tz8IwvUYFgQi1NXtw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@next/swc-darwin-x64@16.6.0-canary.9':
-    resolution: {integrity: sha512-2Bh4urGd7LTXHAvi+vr4ulp3540jZm3J+jQPy78cxKCbq9dqWTR5uglUOxKJniY2WZ7G9jDGN3nLGh0AfgFmjA==}
+  '@next/swc-darwin-x64@16.6.0-canary.25':
+    resolution: {integrity: sha512-QgMa8396SZVmBMNH2DRViDmgKk5Dn7wsZFn9jTWDf23b/JmxxvsWg33HLgNgntiSozS+HKWmltKSugpapLcWuw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@next/swc-linux-arm64-gnu@16.6.0-canary.9':
-    resolution: {integrity: sha512-Qqm48MWyAeXA2YNUBl7LJwSg9oAM9/IvnXCDDX4PFcH9mzOg/jMS0UrccZDGRFUX36bn/TUPVDP6iTijD/tVxw==}
+  '@next/swc-linux-arm64-gnu@16.6.0-canary.25':
+    resolution: {integrity: sha512-SX9jDxF0YGyL2zayjfzChaPVC9ZkSHMB5w2WCSbvDSWAROeVI5V1kgmmOyKLcf4Sc3IE6XWsLbakFs3fHbj9Ew==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
 
-  '@next/swc-linux-arm64-musl@16.6.0-canary.9':
-    resolution: {integrity: sha512-IHCKlAnc2g+Inma7DSoLeNYXkgn9w6vEsmHhuaASNyI7LD3buKqg5JHVlOCYjhTyKwwoH9CRjKn/mOnhY12PIQ==}
+  '@next/swc-linux-arm64-musl@16.6.0-canary.25':
+    resolution: {integrity: sha512-1gkzwuKe7GY9cwLpD+IogZBZXVf4Ot7nUpLFf3+p8ksWOq4E0sA32cywK676eh1jp89tkT5IUHwzt53MmKfhbA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
 
-  '@next/swc-linux-x64-gnu@16.6.0-canary.9':
-    resolution: {integrity: sha512-r87LkQyVPvFz0rqfQyKLc7nU6R1TJo8+njyGzDdErrqXFYPYYyppkT2P4RiY+kmKD6qLdog3N+q83XHUpL5scA==}
+  '@next/swc-linux-x64-gnu@16.6.0-canary.25':
+    resolution: {integrity: sha512-hJ0ZsoJpF/aN9r3de7Mb1ljUNwFMcjRt3AxhxlV/h1w1c2BDwRGNDKcHCmb3U6LsPXpN/g9ZInuECUiF9pofsg==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
 
-  '@next/swc-linux-x64-musl@16.6.0-canary.9':
-    resolution: {integrity: sha512-MRseH1cPk9uGyInXyxVDPMnNMkM4WhOibdE0PcvqTW6gwxIaYCHUydHOgU5oetFgACidOSTKsmBtXq7YAaKVtQ==}
+  '@next/swc-linux-x64-musl@16.6.0-canary.25':
+    resolution: {integrity: sha512-XYVSGKUIKEBSHpL/LXUzlp98/X4ZAVU4ZjVlzAE6C0nHbZU/m5wLkIdzU9OMqrztAkuX0WSJPZ4Vt0of3xeJlg==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
 
-  '@next/swc-win32-arm64-msvc@16.6.0-canary.9':
-    resolution: {integrity: sha512-8XDHMBILMQBbIQWYIxgX+Hi5XXkePuFhI5DPnZpzlo5d/+7MDg7reLGjB8qL6H3XRsetEsfSZAcL9yVjrVZQLQ==}
+  '@next/swc-win32-arm64-msvc@16.6.0-canary.25':
+    resolution: {integrity: sha512-AFlwiPiLhC8uglflW3Dl4LnIcaJ/ed/T0xu61oNOVQAP88mTeAUV9rcMjLV6Jt+ICT/UkNyXxEimqbhEH0AiFA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@next/swc-win32-x64-msvc@16.6.0-canary.9':
-    resolution: {integrity: sha512-8ryGtkwY0suH4N11trAdqBlXlkEFQhOtTcNa58VzCKT7Jx9zf8RXVo6lojAD9ZYRo/Y19Cu8V8DSF3MvRncN9A==}
+  '@next/swc-win32-x64-msvc@16.6.0-canary.25':
+    resolution: {integrity: sha512-Mju/OHwnnHkpgnHg9Y7nqJbYH5cxDdZrLRjJdfrsRgLItVI5SWSqB+njLhfNLDaUiJ5Xh6lv/WmG4r2KiF1+BA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
@@ -541,9 +538,6 @@ packages:
   '@types/hast@3.0.4':
     resolution: {integrity: sha512-WPs+bbQw5aCj+x6laNGWLH3wviHtoCv/P3+otBhbOhJgG8qtpdAMlTCxLtsTWA7LH1Oh/bFCHsBn0TPS5m30EQ==}
 
-  '@types/hogan.js@3.0.5':
-    resolution: {integrity: sha512-/uRaY3HGPWyLqOyhgvW9Aa43BNnLZrNeQxl2p8wqId4UHMfPKolSB+U7BlZyO1ng7MkLnyEAItsBzCG0SDhqrA==}
-
   '@types/mdast@4.0.4':
     resolution: {integrity: sha512-kGaNbPh1k7AFzgpud/gMdvIm5xuECykRR+JnWKQno9TAXVa6WIVCGTPvYGekIDL4uwCZQSYbUxNBSb1aUo79oA==}
 
@@ -552,9 +546,6 @@ packages:
 
   '@types/prop-types@15.7.11':
     resolution: {integrity: sha512-ga8y9v9uyeiLdpKddhxYQkxNDrfvuPrlFb0N1qnZZByvcElJaXthF1UhvCh9TLWJBEHeNtdnbysW7Y6Uq8CVng==}
-
-  '@types/qs@6.9.11':
-    resolution: {integrity: sha512-oGk0gmhnEJK4Yyk+oI7EfXsLayXatCWPHary1MtcmbAifkobT9cM9yutG/hZKIseOU0MqbIwQ/u2nn/Gb+ltuQ==}
 
   '@types/react-dom@18.3.7':
     resolution: {integrity: sha512-MEe3UeoENYVFXzoXEWsvcpg6ZvlrFNlOQ7EOsvhI3CfAXwzPfO8Qwuxd40nepsYKqyyVQnTdEfv68q91yLcKrQ==}
@@ -571,9 +562,6 @@ packages:
     resolution: {integrity: sha512-zuVdFrMJiuCDQUMCzQaD6KL28MjnqqN8XnAqiEq9PNm/hCPTSGfrXCOfwj1ow4LFb/tNymJPwsNbVePc1xFqrQ==}
     deprecated: Potential CWE-502 - Update to 1.3.1 or higher
 
-  abbrev@1.1.1:
-    resolution: {integrity: sha512-nne9/IiQ/hzIhY6pdDnbBtz7DjPTKrY00P/zvPSm5pOFkl6xuGrGnXn/VtTNNfNtAfZ9/1RtehkszU9qcTii0Q==}
-
   acorn-walk@8.3.1:
     resolution: {integrity: sha512-TgUZgYvqZprrl7YldZNoa9OciCAyZR+Ejm9eXzKCmjsF5IKp/wgQ7Z/ZpjpGTIUPwrHQIcYeI8qDh4PsEwxMbw==}
     engines: {node: '>=0.4.0'}
@@ -583,15 +571,10 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  algoliasearch-helper@3.29.3:
-    resolution: {integrity: sha512-gVOMbbPVrCO3Xs+B+BLAIGFqIQow6qHMTYCEeBqLQB9m4ZmKUqMwkEumlal2iyyezHEd4Y0FvFTLbCRutCutIQ==}
+  algoliasearch-helper@4.0.0:
+    resolution: {integrity: sha512-sIAcX+wMZCB5tUwi/nNOIxlj8juqOqAzxcUagTvg8yKCdUVMVVqSZBkuXZAb9UPNQ4YsFXtIuNANlQ/QgJVvsA==}
     peerDependencies:
-      algoliasearch: '>= 3.1 < 6'
-
-  algoliasearch-helper@3.30.3:
-    resolution: {integrity: sha512-gMl/BG+1200HGAB40jr0pa29hoc1RgQ3LnPrj2RkxmXDF1XdsYS+xO6pOZwqY0y75FMWSxornuqIq3A106uhug==}
-    peerDependencies:
-      algoliasearch: '>= 3.1 < 6'
+      algoliasearch: '>= 4 < 6'
 
   algoliasearch@4.24.0:
     resolution: {integrity: sha512-bf0QV/9jVejssFBmz2HQLxUadxk574t4iwjCKp5E7NBzwKkrDEhKPISIIjAU/p6K5qDx3qoeh4+26zWN1jmw3g==}
@@ -811,31 +794,22 @@ packages:
   hast-util-whitespace@3.0.0:
     resolution: {integrity: sha512-88JUN06ipLwsnv+dVn+OIYOvAuvBMy/Qoi6O7mQHxdPXpjy+Cd6xRkWwux7DKO+4sYILtLBRIKgsdpS2gQc7qw==}
 
-  hogan.js@3.0.2:
-    resolution: {integrity: sha512-RqGs4wavGYJWE07t35JQccByczmNUXQT0E12ZYV1VKYu5UiAU9lsos/yBAcf840+zrUQQxgVduCR5/B8nNtibg==}
-    hasBin: true
-
   htm@3.1.1:
     resolution: {integrity: sha512-983Vyg8NwUE7JkZ6NmOqpCZ+sh1bKv2iYTlUkzlWmA5JD2acKoxd4KVxbMmxX/85mtfdnDmTFoNKcg5DGAvxNQ==}
 
   html-void-elements@3.0.0:
     resolution: {integrity: sha512-bEqo66MRXsUGxWHV5IP0PUiAWwoEjba4VCzg0LjFJBpchPaTfyfCKTG6bc5F8ucKec3q5y6qOdGyYTSBEvhCrg==}
 
-  instantsearch-ui-components@0.40.0:
-    resolution: {integrity: sha512-iswxns+LY+CsK70eBxAGNk3rNgbbZsHf9Dy+PA+WHahSe/se1N0cZuHNXyvvRepwsuceogft7HGncA2Nqiv8Bw==}
+  instantsearch-core@1.0.0:
+    resolution: {integrity: sha512-u8jJK/N4pJbkbhRzExhf+d10p3jeOTyVSV+AR8doRAkQPOlLJceTe1hCfJlueCa/QzXCcDTCihcpck2g4R7mng==}
 
-  instantsearch-ui-components@0.46.1:
-    resolution: {integrity: sha512-C2htYrsgz/zTZigJ+SN4FxMXiyBRcNX/NqmoCqQ+58sIPK+Msns6EnJBXBP4a0uwiVjGhMfIQMQCnKVAKUYswg==}
+  instantsearch-ui-components@1.0.0:
+    resolution: {integrity: sha512-qiJjop35eNf6nhRbu1ZSd3yhKaSJrpq+nHW1g8CugmJhrpX+s1wRLadNVzgg09J+qOgU12HOz83cKUzf0OGnmQ==}
 
-  instantsearch.js@4.116.0:
-    resolution: {integrity: sha512-d3qolbGBPNCTmoTwSBgXVCXKv/6Ow+gx0AEmNinQyliaoCLXUBgTrh/0dzKJu/j7itw1PYrjUZ6FwtTA1bJnQw==}
+  instantsearch.js@5.0.0:
+    resolution: {integrity: sha512-bIfFW7rpDT+fBkw+g1mR3Ke+9roMLP1iBeqFH3PjfYRpc1B+aMiA7Gdw2KtjNiRO7saUGqiD6cjP6yVNn/69bg==}
     peerDependencies:
-      algoliasearch: '>= 3.1 < 6'
-
-  instantsearch.js@4.123.1:
-    resolution: {integrity: sha512-+Bgjd15AmF/EcX8XM2RDZJoOP76jEDfbV3ajcJdT+1B9pEIiUdGTCstFO7jCr5X1xbrivAtYvt8HTnrp5kDOAg==}
-    peerDependencies:
-      algoliasearch: '>= 3.1 < 6'
+      algoliasearch: '>= 4 < 6'
 
   is-binary-path@2.1.0:
     resolution: {integrity: sha512-ZMERYes6pDydyuGidse7OsHxtbI7WVeUEozgR/g7rd0xUimYNlvZRE/K2MgZTjWy725IfelLeVcEM97mmtRGXw==}
@@ -900,15 +874,6 @@ packages:
   make-error@1.3.6:
     resolution: {integrity: sha512-s8UhlNe7vPKomQhC1qFelMokr/Sc3AgNbso3n74mVPA5LTZwkB9NlXf4XPamLxJE8h0gh73rM94xvwRT2CVInw==}
 
-  markdown-to-jsx@7.7.17:
-    resolution: {integrity: sha512-7mG/1feQ0TX5I7YyMZVDgCC/y2I3CiEhIRQIhyov9nGBP5eoVrOXXHuL5ZP8GRfxVZKRiXWJgwXkb9It+nQZfQ==}
-    engines: {node: '>= 10'}
-    peerDependencies:
-      react: '>= 0.14.0'
-    peerDependenciesMeta:
-      react:
-        optional: true
-
   mdast-util-to-hast@13.2.0:
     resolution: {integrity: sha512-QGYKEuUsYT9ykKBCMOEDLsU5JRObWQusAolFMeko/tYPufNkRffBAQjIE+99jbA87xv6FgmjLtwjh9wBWajwAA==}
 
@@ -947,10 +912,6 @@ packages:
     resolution: {integrity: sha512-qOOzS1cBTWYF4BH8fVePDBOO9iptMnGUEZwNc/cMWnTV2nVLZ7VoNWEPHkYczZA0pdoA7dl6e7FL659nX9S2aw==}
     engines: {node: '>=16 || 14 >=14.17'}
 
-  mkdirp@0.3.0:
-    resolution: {integrity: sha512-OHsdUcVAQ6pOtg5JYWpCBo9W/GySVuwvP9hueRMW7UqshC0tbfzLv8wjySTPm3tfUZ/21CE9E1pJagOA91Pxew==}
-    deprecated: Legacy versions of mkdirp are no longer supported. Please update to mkdirp 1.x. (Note that the API surface has changed to use Promises in 1.x.)
-
   mz@2.7.0:
     resolution: {integrity: sha512-z81GNO7nnYMEhrGh9LeymoE4+Yr0Wn5McHIZMK5cfQCl+NDX08sCZgUc9/6MHni9IWuFLm1Z3HTCXu2z9fN62Q==}
 
@@ -964,8 +925,8 @@ packages:
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
     hasBin: true
 
-  next@16.6.0-canary.9:
-    resolution: {integrity: sha512-csJFuT165gTtaYoKXo0KxsfDqV4KTuJA0DMZ/847Hy/veGTy5fxTMsGXujVopf+TK4ErfhqJuM/+akBUe+hGCA==}
+  next@16.6.0-canary.25:
+    resolution: {integrity: sha512-Ik6RejOGps0UGdu7NpeW4Dl38SaG/6TUCBoEy7Uc3FJ88pHdBDRjKnDOs7dbc03nIWgiNClc9w/jcRmOPB03sg==}
     engines: {node: '>=20.9.0'}
     hasBin: true
     peerDependencies:
@@ -988,10 +949,6 @@ packages:
   node-releases@2.0.55:
     resolution: {integrity: sha512-mIrE/Cw9y+9Au6dS5vDKDhQza9YvG6w+ZrS6X+ZzA7yFW/soAeaups4Qzn1bL6g5FVy8WtP79+0j82oPIbqRjQ==}
     engines: {node: '>=18'}
-
-  nopt@1.0.10:
-    resolution: {integrity: sha512-NWmpvLSqUrgrAC9HCuxEvb+PSloHpqVu+FqcO4eeF2h5qYRhA7ev6KvelyQAKtegUbC6RypJnlEOhd8vloNKYg==}
-    hasBin: true
 
   normalize-path@3.0.0:
     resolution: {integrity: sha512-6eZs5Ls3WtCisHWp9S2GUy8dqkpGi4BVSz3GaqiE6ezub0512ESztXUwUB6C6IKbQkY2Pnb/mD4WYojCRwcwLA==}
@@ -1096,10 +1053,6 @@ packages:
   property-information@6.5.0:
     resolution: {integrity: sha512-PgTgs/BlvHxOu8QuEN7wi5A0OmXaBcHpmCSTehcs6Uuu9IkDIEo13Hy7n898RHfrQ49vKCoGeWZSaAK01nwVig==}
 
-  qs@6.9.7:
-    resolution: {integrity: sha512-IhMFgUmuNpyRfxA90umL7ByLlgRXu6tIfKPpF5TmcfRLlLCckfP/g3IQmju6jjpu+Hh8rA+2p6A27ZSPOOHdKw==}
-    engines: {node: '>=0.6'}
-
   queue-microtask@1.2.3:
     resolution: {integrity: sha512-NuaNSa6flKT5JaSYQzJok04JzTL1CA6aGhv5rfLW3PgqA+M2ChpZQnAC8h8i4ZFkBS8X5RqkDBHA7r4hej3K9A==}
 
@@ -1108,22 +1061,22 @@ packages:
     peerDependencies:
       react: ^18.3.1
 
-  react-instantsearch-core@7.55.1:
-    resolution: {integrity: sha512-UTTcCt9qWLd2jrd8bRSnDp4iGLTz4vlQg3lo2uVgbW2ZmFXwAgrEP4E3eQqhrSCR04QOKGFnR9kj2n4mjGdVcg==}
+  react-instantsearch-core@8.0.0:
+    resolution: {integrity: sha512-HE6jAzXqDtoBCE9l/ibiA3GWYPae2Rb2JAeEOuBvzx7ts6tZL9k7UQhjyq/p5N/hRFSy6YWQTGPxU0bY1CMg6g==}
     peerDependencies:
-      algoliasearch: '>= 3.1 < 6'
+      algoliasearch: '>= 4 < 6'
       react: '>= 16.8.0 < 20'
 
-  react-instantsearch-nextjs@0.3.21:
-    resolution: {integrity: sha512-GDhi7jabacahXjqkkwQN0Lq3FaW3pwIMz6ac5GeOqJkqqfEFAluUuNHgkjGOT+MVPnVmpnbQyRgOxUSL8SXYVQ==}
+  react-instantsearch-nextjs@2.0.0:
+    resolution: {integrity: sha512-VxLU6mYMiLRWITIie4nPipfU/SrapFDdEK2D4yLiKPTZCbu2TZnRzH/64XXFxG5fRVsaMLOGrxo7HSk/tDjmHQ==}
     peerDependencies:
-      next: '>= 13.4 < 15'
-      react-instantsearch: '>= 7.1.0 < 8'
+      next: '>= 13.4 < 17'
+      react-instantsearch: '>= 8.0.0-0 < 9'
 
-  react-instantsearch@7.55.1:
-    resolution: {integrity: sha512-ApubQ+4aI+JuZMItWrphkQ80yBxR3OIVoZ+l5K3G9UfKXlMRRCN+N9WGYJtfkQ4zNTGS4R6A5sXidmyvr4Dn6Q==}
+  react-instantsearch@8.0.0:
+    resolution: {integrity: sha512-OQ5jEUcEZKf5wnPiyFc1Ng09wahRLpbTHYuHNTjbEko+nSp8iVDblmE2dTxjOH4JdICxVKv5SdY2viqaeSECjg==}
     peerDependencies:
-      algoliasearch: '>= 3.1 < 6'
+      algoliasearch: '>= 4 < 6'
       react: '>= 16.8.0 < 20'
       react-dom: '>= 16.8.0 < 20'
 
@@ -1395,8 +1348,6 @@ snapshots:
       '@algolia/requester-common': 4.24.0
       '@algolia/transporter': 4.24.0
 
-  '@algolia/events@4.0.1': {}
-
   '@algolia/logger-common@4.24.0': {}
 
   '@algolia/logger-console@4.24.0':
@@ -1617,7 +1568,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.1
       '@jridgewell/sourcemap-codec': 1.4.15
 
-  '@next/env@16.6.0-canary.9': {}
+  '@next/env@16.6.0-canary.25': {}
 
   '@next/safe-image-optimization-darwin-arm64@0.0.5':
     optional: true
@@ -1666,33 +1617,33 @@ snapshots:
       '@next/safe-image-optimization-win32-arm64-msvc': 0.0.5
       '@next/safe-image-optimization-win32-x64-msvc': 0.0.5
 
-  '@next/swc-darwin-arm64@16.6.0-canary.9':
+  '@next/swc-darwin-arm64@16.6.0-canary.25':
     optional: true
 
-  '@next/swc-darwin-x64@16.6.0-canary.9':
+  '@next/swc-darwin-x64@16.6.0-canary.25':
     optional: true
 
-  '@next/swc-linux-arm64-gnu@16.6.0-canary.9':
+  '@next/swc-linux-arm64-gnu@16.6.0-canary.25':
     optional: true
 
-  '@next/swc-linux-arm64-musl@16.6.0-canary.9':
+  '@next/swc-linux-arm64-musl@16.6.0-canary.25':
     optional: true
 
-  '@next/swc-linux-x64-gnu@16.6.0-canary.9':
+  '@next/swc-linux-x64-gnu@16.6.0-canary.25':
     optional: true
 
-  '@next/swc-linux-x64-musl@16.6.0-canary.9':
+  '@next/swc-linux-x64-musl@16.6.0-canary.25':
     optional: true
 
-  '@next/swc-win32-arm64-msvc@16.6.0-canary.9':
+  '@next/swc-win32-arm64-msvc@16.6.0-canary.25':
     optional: true
 
-  '@next/swc-win32-x64-msvc@16.6.0-canary.9':
+  '@next/swc-win32-x64-msvc@16.6.0-canary.25':
     optional: true
 
-  '@next/third-parties@15.5.29(next@16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
+  '@next/third-parties@15.5.29(next@16.6.0-canary.25(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
     dependencies:
-      next: 16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      next: 16.6.0-canary.25(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
       third-party-capital: 1.0.20
 
@@ -1764,8 +1715,6 @@ snapshots:
     dependencies:
       '@types/unist': 3.0.2
 
-  '@types/hogan.js@3.0.5': {}
-
   '@types/mdast@4.0.4':
     dependencies:
       '@types/unist': 3.0.2
@@ -1775,8 +1724,6 @@ snapshots:
       undici-types: 6.21.0
 
   '@types/prop-types@15.7.11': {}
-
-  '@types/qs@6.9.11': {}
 
   '@types/react-dom@18.3.7(@types/react@18.3.32)':
     dependencies:
@@ -1791,20 +1738,12 @@ snapshots:
 
   '@ungap/structured-clone@1.2.0': {}
 
-  abbrev@1.1.1: {}
-
   acorn-walk@8.3.1: {}
 
   acorn@8.11.3: {}
 
-  algoliasearch-helper@3.29.3(algoliasearch@4.24.0):
+  algoliasearch-helper@4.0.0(algoliasearch@4.24.0):
     dependencies:
-      '@algolia/events': 4.0.1
-      algoliasearch: 4.24.0
-
-  algoliasearch-helper@3.30.3(algoliasearch@4.24.0):
-    dependencies:
-      '@algolia/events': 4.0.1
       algoliasearch: 4.24.0
 
   algoliasearch@4.24.0:
@@ -2034,59 +1973,37 @@ snapshots:
     dependencies:
       '@types/hast': 3.0.4
 
-  hogan.js@3.0.2:
-    dependencies:
-      mkdirp: 0.3.0
-      nopt: 1.0.10
-
   htm@3.1.1: {}
 
   html-void-elements@3.0.0: {}
 
-  instantsearch-ui-components@0.40.0(react@18.3.1):
+  instantsearch-core@1.0.0(algoliasearch@4.24.0):
     dependencies:
-      '@swc/helpers': 0.5.18
-      markdown-to-jsx: 7.7.17(react@18.3.1)
-    transitivePeerDependencies:
-      - react
-
-  instantsearch-ui-components@0.46.1:
-    dependencies:
-      '@swc/helpers': 0.5.18
-
-  instantsearch.js@4.116.0(algoliasearch@4.24.0):
-    dependencies:
-      '@algolia/events': 4.0.1
       '@swc/helpers': 0.5.18
       '@types/dom-speech-recognition': 0.0.1
-      '@types/google.maps': 3.58.1
-      '@types/hogan.js': 3.0.5
-      '@types/qs': 6.9.11
-      algoliasearch: 4.24.0
-      algoliasearch-helper: 3.29.3(algoliasearch@4.24.0)
-      hogan.js: 3.0.2
-      htm: 3.1.1
-      instantsearch-ui-components: 0.40.0(react@18.3.1)
-      preact: 10.19.3
-      qs: 6.9.7
-      react: 18.3.1
+      algoliasearch-helper: 4.0.0(algoliasearch@4.24.0)
       search-insights: 2.17.2
+    transitivePeerDependencies:
+      - algoliasearch
 
-  instantsearch.js@4.123.1(algoliasearch@4.24.0):
+  instantsearch-ui-components@1.0.0(algoliasearch@4.24.0):
     dependencies:
-      '@algolia/events': 4.0.1
+      '@swc/helpers': 0.5.18
+      instantsearch-core: 1.0.0(algoliasearch@4.24.0)
+    transitivePeerDependencies:
+      - algoliasearch
+
+  instantsearch.js@5.0.0(algoliasearch@4.24.0):
+    dependencies:
       '@swc/helpers': 0.5.18
       '@types/dom-speech-recognition': 0.0.1
       '@types/google.maps': 3.58.1
-      '@types/hogan.js': 3.0.5
-      '@types/qs': 6.9.11
       algoliasearch: 4.24.0
-      algoliasearch-helper: 3.30.3(algoliasearch@4.24.0)
-      hogan.js: 3.0.2
+      algoliasearch-helper: 4.0.0(algoliasearch@4.24.0)
       htm: 3.1.1
-      instantsearch-ui-components: 0.46.1
+      instantsearch-core: 1.0.0(algoliasearch@4.24.0)
+      instantsearch-ui-components: 1.0.0(algoliasearch@4.24.0)
       preact: 10.19.3
-      qs: 6.9.7
       react: 18.3.1
       search-insights: 2.17.2
 
@@ -2138,10 +2055,6 @@ snapshots:
 
   make-error@1.3.6: {}
 
-  markdown-to-jsx@7.7.17(react@18.3.1):
-    optionalDependencies:
-      react: 18.3.1
-
   mdast-util-to-hast@13.2.0:
     dependencies:
       '@types/hast': 3.0.4
@@ -2188,8 +2101,6 @@ snapshots:
 
   minipass@7.1.2: {}
 
-  mkdirp@0.3.0: {}
-
   mz@2.7.0:
     dependencies:
       any-promise: 1.3.0
@@ -2200,9 +2111,9 @@ snapshots:
 
   nanoid@3.3.7: {}
 
-  next@16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  next@16.6.0-canary.25(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
-      '@next/env': 16.6.0-canary.9
+      '@next/env': 16.6.0-canary.25
       '@next/safe-image-optimization': 0.0.5
       '@swc/helpers': 0.5.24
       baseline-browser-mapping: 2.11.22
@@ -2212,14 +2123,14 @@ snapshots:
       react-dom: 18.3.1(react@18.3.1)
       styled-jsx: 5.1.6(react@18.3.1)
     optionalDependencies:
-      '@next/swc-darwin-arm64': 16.6.0-canary.9
-      '@next/swc-darwin-x64': 16.6.0-canary.9
-      '@next/swc-linux-arm64-gnu': 16.6.0-canary.9
-      '@next/swc-linux-arm64-musl': 16.6.0-canary.9
-      '@next/swc-linux-x64-gnu': 16.6.0-canary.9
-      '@next/swc-linux-x64-musl': 16.6.0-canary.9
-      '@next/swc-win32-arm64-msvc': 16.6.0-canary.9
-      '@next/swc-win32-x64-msvc': 16.6.0-canary.9
+      '@next/swc-darwin-arm64': 16.6.0-canary.25
+      '@next/swc-darwin-x64': 16.6.0-canary.25
+      '@next/swc-linux-arm64-gnu': 16.6.0-canary.25
+      '@next/swc-linux-arm64-musl': 16.6.0-canary.25
+      '@next/swc-linux-x64-gnu': 16.6.0-canary.25
+      '@next/swc-linux-x64-musl': 16.6.0-canary.25
+      '@next/swc-win32-arm64-msvc': 16.6.0-canary.25
+      '@next/swc-win32-x64-msvc': 16.6.0-canary.25
       sharp: 0.35.6(@types/node@22.20.7)
     transitivePeerDependencies:
       - '@babel/core'
@@ -2228,10 +2139,6 @@ snapshots:
       - babel-plugin-macros
 
   node-releases@2.0.55: {}
-
-  nopt@1.0.10:
-    dependencies:
-      abbrev: 1.1.1
 
   normalize-path@3.0.0: {}
 
@@ -2317,8 +2224,6 @@ snapshots:
 
   property-information@6.5.0: {}
 
-  qs@6.9.7: {}
-
   queue-microtask@1.2.3: {}
 
   react-dom@18.3.1(react@18.3.1):
@@ -2327,29 +2232,33 @@ snapshots:
       react: 18.3.1
       scheduler: 0.23.2
 
-  react-instantsearch-core@7.55.1(algoliasearch@4.24.0)(react@18.3.1):
+  react-instantsearch-core@8.0.0(algoliasearch@4.24.0)(react@18.3.1):
     dependencies:
       '@swc/helpers': 0.5.18
       algoliasearch: 4.24.0
-      algoliasearch-helper: 3.30.3(algoliasearch@4.24.0)
-      instantsearch.js: 4.123.1(algoliasearch@4.24.0)
+      algoliasearch-helper: 4.0.0(algoliasearch@4.24.0)
+      instantsearch-core: 1.0.0(algoliasearch@4.24.0)
       react: 18.3.1
       use-sync-external-store: 1.2.0(react@18.3.1)
 
-  react-instantsearch-nextjs@0.3.21(next@16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-instantsearch@7.55.1(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)):
+  react-instantsearch-nextjs@2.0.0(algoliasearch@4.24.0)(next@16.6.0-canary.25(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-instantsearch@8.0.0(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)):
     dependencies:
-      next: 16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      react-instantsearch: 7.55.1(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@swc/helpers': 0.5.18
+      instantsearch-core: 1.0.0(algoliasearch@4.24.0)
+      next: 16.6.0-canary.25(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-instantsearch: 8.0.0(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+    transitivePeerDependencies:
+      - algoliasearch
 
-  react-instantsearch@7.55.1(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  react-instantsearch@8.0.0(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
       '@swc/helpers': 0.5.18
       algoliasearch: 4.24.0
-      instantsearch-ui-components: 0.46.1
-      instantsearch.js: 4.123.1(algoliasearch@4.24.0)
+      instantsearch-core: 1.0.0(algoliasearch@4.24.0)
+      instantsearch-ui-components: 1.0.0(algoliasearch@4.24.0)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
-      react-instantsearch-core: 7.55.1(algoliasearch@4.24.0)(react@18.3.1)
+      react-instantsearch-core: 8.0.0(algoliasearch@4.24.0)(react@18.3.1)
 
   react@18.3.1:
     dependencies:
