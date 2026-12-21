@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@next/third-parties':
         specifier: ^15.5.29
-        version: 15.5.29(next@16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+        version: 15.5.29(next@16.6.0-canary.28(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
       '@shikijs/transformers':
         specifier: ^1.22.2
         version: 1.22.2
@@ -22,7 +22,7 @@ importers:
         version: 4.116.0(algoliasearch@4.24.0)
       next:
         specifier: canary
-        version: 16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: 16.6.0-canary.28(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react:
         specifier: ^18.3.1
         version: 18.3.1
@@ -34,7 +34,7 @@ importers:
         version: 7.55.1(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-instantsearch-nextjs:
         specifier: ^0.3.21
-        version: 0.3.21(next@16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-instantsearch@7.55.1(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+        version: 0.3.21(next@16.6.0-canary.28(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-instantsearch@7.55.1(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       server-only:
         specifier: ^0.0.1
         version: 0.0.1
@@ -62,7 +62,7 @@ importers:
         version: 10.5.6(postcss@8.4.47)
       glob:
         specifier: ^11.0.0
-        version: 11.0.0
+        version: 11.1.0
       postcss:
         specifier: ^8.4.47
         version: 8.4.47
@@ -340,6 +340,10 @@ packages:
     resolution: {integrity: sha512-O8jcjabXaleOG9DQ0+ARXWZBTfnP4WNAqzuiJK7ll44AmxGKv/J2M4TPjxjY3znBCfvBXFzucm1twdyFybFqEA==}
     engines: {node: '>=12'}
 
+  '@isaacs/cliui@9.0.0':
+    resolution: {integrity: sha512-AokJm4tuBHillT+FpMtxQ60n8ObyXBatq7jD2/JA9dxbDDokKQm8KMht5ibGzLVU9IJDIKK4TPKgMHEYMn3lMg==}
+    engines: {node: '>=18'}
+
   '@jridgewell/gen-mapping@0.3.3':
     resolution: {integrity: sha512-HLhSWOLRi875zjjMG/r+Nv0oCW8umGb0BgEhyX3dDX3egwZtB8PqLnjz3yedt8R5StBrzcg4aBpnh8UA9D1BoQ==}
     engines: {node: '>=6.0.0'}
@@ -361,8 +365,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.9':
     resolution: {integrity: sha512-3Belt6tdc8bPgAtbcmdtNJlirVoTmEb5e2gC94PnkwEW9jI6CAHUeoG85tjWP5WquqfavoMtMwiG4P926ZKKuQ==}
 
-  '@next/env@16.6.0-canary.9':
-    resolution: {integrity: sha512-O+Rl12oraS3ti/jff58Sx+5QBaHz+LATsg1idcNl1+cM8uCR1Vk1uq9WCy6MJmMu/fLTrr0cIZLcbSIY/Y8FSQ==}
+  '@next/env@16.6.0-canary.28':
+    resolution: {integrity: sha512-31FPDBprr4kxiiVft1TJ9BRRzBml8dGcL2M3HQjCxoWT1qsgp/Xomm8LFTgNSRsYXqW4TC2KgBA/Mh3lwRmb4g==}
 
   '@next/safe-image-optimization-darwin-arm64@0.0.5':
     resolution: {integrity: sha512-eLmNqQUXb15/Rxdax/VJAgumutFqlSs5pcWYFYv/34UXaI9uTaguhBcPCkSlJWzrpmtLhDWR/iF86efmmcglJA==}
@@ -426,50 +430,50 @@ packages:
       '@next/safe-image-optimization-wasm32':
         optional: true
 
-  '@next/swc-darwin-arm64@16.6.0-canary.9':
-    resolution: {integrity: sha512-NbYCNwN+l2wLfq8d91Uw3kqgWVqaNp+XBTN2x3bFfidP1sgbT9YwldOe9DuIzIm1+TsgtIT2lN6nkWK6xivhjA==}
+  '@next/swc-darwin-arm64@16.6.0-canary.28':
+    resolution: {integrity: sha512-92JwpwNrEUUKsMIKcI7034ASDawYA7nslTSMns/Db6zRIWQUCdoGr4GkmoUWDc61/hzQvmgyvJh+5ebzFJRMDw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@next/swc-darwin-x64@16.6.0-canary.9':
-    resolution: {integrity: sha512-2Bh4urGd7LTXHAvi+vr4ulp3540jZm3J+jQPy78cxKCbq9dqWTR5uglUOxKJniY2WZ7G9jDGN3nLGh0AfgFmjA==}
+  '@next/swc-darwin-x64@16.6.0-canary.28':
+    resolution: {integrity: sha512-e0lUrsXfdjFlECGCooVdo6/m2s1RD6cuVP5cprw8gSSubjJ+iULwOdWvl3OQLBrnAHzW2M8C8hRGv4QBt1kdWQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@next/swc-linux-arm64-gnu@16.6.0-canary.9':
-    resolution: {integrity: sha512-Qqm48MWyAeXA2YNUBl7LJwSg9oAM9/IvnXCDDX4PFcH9mzOg/jMS0UrccZDGRFUX36bn/TUPVDP6iTijD/tVxw==}
+  '@next/swc-linux-arm64-gnu@16.6.0-canary.28':
+    resolution: {integrity: sha512-uvs58ARn4d8HdPg+M7VZPWaBetHwWI57VatNwtnNawszfCROaiSb1f6+Qw2otuN+aFMhWOpYiulbsR7iZm+sXg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
 
-  '@next/swc-linux-arm64-musl@16.6.0-canary.9':
-    resolution: {integrity: sha512-IHCKlAnc2g+Inma7DSoLeNYXkgn9w6vEsmHhuaASNyI7LD3buKqg5JHVlOCYjhTyKwwoH9CRjKn/mOnhY12PIQ==}
+  '@next/swc-linux-arm64-musl@16.6.0-canary.28':
+    resolution: {integrity: sha512-Kx4/DT130tnyjCW5uQ8/0Tp29aw+0fwcrBTepH81hVDOQC5oH6AsVTKFj5o14331Qk06aYgGXxKXH6R+s/6q/w==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
 
-  '@next/swc-linux-x64-gnu@16.6.0-canary.9':
-    resolution: {integrity: sha512-r87LkQyVPvFz0rqfQyKLc7nU6R1TJo8+njyGzDdErrqXFYPYYyppkT2P4RiY+kmKD6qLdog3N+q83XHUpL5scA==}
+  '@next/swc-linux-x64-gnu@16.6.0-canary.28':
+    resolution: {integrity: sha512-i2PjkiYABQokmJ7XoPm8M9nomDiy0TPWgFg0yYl4lJGb5HSUKctOm3e9AVb+Q9liw/+5HX8ZkFpITX51sSW7Yw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
 
-  '@next/swc-linux-x64-musl@16.6.0-canary.9':
-    resolution: {integrity: sha512-MRseH1cPk9uGyInXyxVDPMnNMkM4WhOibdE0PcvqTW6gwxIaYCHUydHOgU5oetFgACidOSTKsmBtXq7YAaKVtQ==}
+  '@next/swc-linux-x64-musl@16.6.0-canary.28':
+    resolution: {integrity: sha512-PHp9x1Tqz6iW+rhc+lZMjL5AZ2cAanuiVy9YOx8XbW2Sz+0vfkZxxttu1POAnt0gMRnG9cx8Nv3dfBQ1yuHlyw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
 
-  '@next/swc-win32-arm64-msvc@16.6.0-canary.9':
-    resolution: {integrity: sha512-8XDHMBILMQBbIQWYIxgX+Hi5XXkePuFhI5DPnZpzlo5d/+7MDg7reLGjB8qL6H3XRsetEsfSZAcL9yVjrVZQLQ==}
+  '@next/swc-win32-arm64-msvc@16.6.0-canary.28':
+    resolution: {integrity: sha512-l53ag4++lY0qWiSMS+RDliI1guMehRGzPyAaK2OI4bptg0q50ICD/0RvF++Rm3Oz6ojODSXec19X4ynDg+OqyA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@next/swc-win32-x64-msvc@16.6.0-canary.9':
-    resolution: {integrity: sha512-8ryGtkwY0suH4N11trAdqBlXlkEFQhOtTcNa58VzCKT7Jx9zf8RXVo6lojAD9ZYRo/Y19Cu8V8DSF3MvRncN9A==}
+  '@next/swc-win32-x64-msvc@16.6.0-canary.28':
+    resolution: {integrity: sha512-EmGCHNcVLKD70Gq7HgSzHKnVaO7mEO6c9mlPjNVxC1l9MjSKpartXnK7g04YwXppdvteck9WOtUevOjADeugkg==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
@@ -635,6 +639,10 @@ packages:
   balanced-match@1.0.2:
     resolution: {integrity: sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw==}
 
+  balanced-match@4.0.4:
+    resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
+    engines: {node: 18 || 20 || >=22}
+
   baseline-browser-mapping@2.11.22:
     resolution: {integrity: sha512-pWc4w51fBFd7mav43/zKRC+RI6f4yfzQoVlfvE8dECePyfkn1bzLp01Fj0QACcyCZyFhiEMyD2qScfKRWgWibA==}
     engines: {node: '>=6.0.0'}
@@ -644,8 +652,12 @@ packages:
     resolution: {integrity: sha512-jDctJ/IVQbZoJykoeHbhXpOlNBqGNcwXJKJog42E5HDPUwQTSdjCHdihjj0DlnheQ7blbT6dHOafNAiS8ooQKA==}
     engines: {node: '>=8'}
 
-  brace-expansion@2.0.1:
-    resolution: {integrity: sha512-XnAIvQ8eM+kC6aULx6wuQiwVsnzsi9d3WxzV3FpWTGA19F621kwdbsAcFKXgKUHZWsy+mY6iL1sHTxWEFCytDA==}
+  brace-expansion@2.1.8:
+    resolution: {integrity: sha512-BnlDzDYQoplTsZSvPi86CNzmbcb07X8ufR8fk1zivaiEJlXJkiq1MQyDCVmlWcsWbj6aWXqHnrwwevbrm/Saig==}
+
+  brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
+    engines: {node: 20 || >=22}
 
   braces@3.0.2:
     resolution: {integrity: sha512-b8um+L1RzM3WDSzvhm6gIz1yfTbBt6YTlcEKAvsmqCZZFw46z626lVj9j1yEPW33H5H+lBQpZMP1k8l+78Ha0A==}
@@ -703,8 +715,8 @@ packages:
   create-require@1.1.1:
     resolution: {integrity: sha512-dcKFX3jn0MpIaXjisoRvexIJVEKzaq7z2rZKxf+MSr9TkdmHmsU4m2lcLojrj/FHl8mk5VxMmYA+ftRkP/3oKQ==}
 
-  cross-spawn@7.0.3:
-    resolution: {integrity: sha512-iRDPJKUPVEND7dHPO8rkbOnPpyDygcDFtWjpeWNCgy8WP2rXcxXL8TskReQl6OrB2G7+UJrags1q15Fudc7G6w==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   cssesc@3.0.0:
@@ -767,8 +779,8 @@ packages:
     resolution: {integrity: sha512-YsGpe3WHLK8ZYi4tWDg2Jy3ebRz2rXowDxnld4bkQB00cc/1Zw9AWnC0i9ztDJitivtQvaI9KaLyKrc+hBW0yg==}
     engines: {node: '>=8'}
 
-  foreground-child@3.1.1:
-    resolution: {integrity: sha512-TMKDUnIte6bfb5nWv7V/caI169OHgvwjb7V4WkeUvbQQdjr5rWKqHFiKWb/fcOwB+CzBT+qbWjvj+DVwRskpIg==}
+  foreground-child@3.3.1:
+    resolution: {integrity: sha512-gIXjKqtFuWEgzFRJA9WCQeSJLZDjgJUOMCMzxtvFq/37KojM1BFGufqsCy0r4qSQmYLsZYMeyRqzIWOMup03sw==}
     engines: {node: '>=14'}
 
   fraction.js@5.3.4:
@@ -790,13 +802,13 @@ packages:
     resolution: {integrity: sha512-XxwI8EOhVQgWp6iDL+3b0r86f4d6AX6zSU55HfB4ydCEuXLXc5FcYeOu+nnGftS4TEju/11rt4KJPTMgbfmv4A==}
     engines: {node: '>=10.13.0'}
 
-  glob@10.4.5:
-    resolution: {integrity: sha512-7Bv8RF0k6xjo7d4A/PxYLbUCfb6c+Vpd2/mB2yRDlew7Jb5hEXiCD9ibfO7wpk8i4sevK6DFny9h7EYbM3/sHg==}
+  glob@10.5.0:
+    resolution: {integrity: sha512-DfXN8DfhJ7NH3Oe7cFmu3NCu1wKbkReJ8TorzSAFbSKrlNaQSKfIzqYqVY8zlbs2NLBbWpRiU52GX2PbaBVNkg==}
     deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     hasBin: true
 
-  glob@11.0.0:
-    resolution: {integrity: sha512-9UiX/Bl6J2yaBbxKoEBRm4Cipxgok8kQYcOPEhScPwebu2I0HoQOuYdIO6S3hLuWoZgpDpwQZMzTFxgpkyT76g==}
+  glob@11.1.0:
+    resolution: {integrity: sha512-vuNwKSaKiqm7g0THUBu2x7ckSs3XJLXE+2ssL7/MfTGPLLcrJQ/4Uq1CjPTtO5cCIiRxqvN6Twy1qOwhL0Xjcw==}
     engines: {node: 20 || >=22}
     deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     hasBin: true
@@ -863,12 +875,11 @@ packages:
   isexe@2.0.0:
     resolution: {integrity: sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw==}
 
-  jackspeak@3.1.2:
-    resolution: {integrity: sha512-kWmLKn2tRtfYMF/BakihVVRzBKOxz4gJMiL2Rj91WnAB5TPZumSH99R/Yf1qE1u4uRimvCSJfm6hnxohXeEXjQ==}
-    engines: {node: '>=14'}
+  jackspeak@3.4.3:
+    resolution: {integrity: sha512-OGlZQpz2yfahA/Rd1Y8Cd9SIEsqvXkLVoSw/cgwhnhFMDbsQFeZYoJJ7bIZBS9BcamUW96asq/npPWugM+RQBw==}
 
-  jackspeak@4.0.2:
-    resolution: {integrity: sha512-bZsjR/iRjl1Nk1UkjGpAzLNfQtzuijhn2g+pbZb98HQ1Gk8vM9hfbxeMBP+M2/UUdwj0RqGG3mlvk2MsAqwvEw==}
+  jackspeak@4.2.3:
+    resolution: {integrity: sha512-ykkVRwrYvFm1nb2AJfKKYPr0emF6IiXDYUaFx4Zn9ZuIH7MrzEZ3sD5RlqGXNRpHtvUHJyOnCEFxOlNDtGo7wg==}
     engines: {node: 20 || >=22}
 
   jiti@1.21.7:
@@ -889,12 +900,11 @@ packages:
     resolution: {integrity: sha512-lyuxPGr/Wfhrlem2CL/UcnUc1zcqKAImBDzukY7Y5F/yQiNdko6+fRLevlw1HgMySw7f611UIY408EtxRSoK3Q==}
     hasBin: true
 
-  lru-cache@10.2.0:
-    resolution: {integrity: sha512-2bIM8x+VAf6JT4bKAljS1qUWgMsqZRPGJS6FSahIMPVvctcNhyVp7AJu7quxOW9jwkryBReKZY5tY5JYv2n/7Q==}
-    engines: {node: 14 || >=16.14}
+  lru-cache@10.4.3:
+    resolution: {integrity: sha512-JNAzZcXrCt42VGLuYz0zfAzDfAvJWW6AfYlDBQyDV5DClI2m5sAmK+OIO7s59XfsRsWHp02jAJrRadPRGTt6SQ==}
 
-  lru-cache@11.0.1:
-    resolution: {integrity: sha512-CgeuL5uom6j/ZVrg7G/+1IXqRY8JXX4Hghfy5YE0EhoYQWvndP1kufu58cmZLNIDKnRhZrXfdS9urVWx98AipQ==}
+  lru-cache@11.6.4:
+    resolution: {integrity: sha512-DGhmmNO2DWLt3F78HM4TyqPfT3sFdQMOwqKvDRqdLfBPBnPeyGrXi+haxlZqTEKiyHO0RPNnlJVs5DrqvTAg+w==}
     engines: {node: 20 || >=22}
 
   make-error@1.3.6:
@@ -935,16 +945,16 @@ packages:
     resolution: {integrity: sha512-PXwfBhYu0hBCPw8Dn0E+WDYb7af3dSLVWKi3HGv84IdF4TyFoC0ysxFd0Goxw7nSv4T/PzEJQxsYsEiFCKo2BA==}
     engines: {node: '>=8.6'}
 
-  minimatch@10.0.1:
-    resolution: {integrity: sha512-ethXTt3SGGR+95gudmqJ1eNhRO7eGEGIgYA9vnPatK4/etz2MEVDno5GMCibdMTuBMyElzIlgxMna3K94XDIDQ==}
-    engines: {node: 20 || >=22}
+  minimatch@10.2.6:
+    resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
+    engines: {node: 18 || 20 || >=22}
 
-  minimatch@9.0.4:
-    resolution: {integrity: sha512-KqWh+VchfxcMNRAJjj2tnsSJdNbHsVgnkBhTNrW7AjVo6OvLtxw8zfT9oLw1JSohlFzJ8jCoTgaoXvJ+kHt6fw==}
+  minimatch@9.0.9:
+    resolution: {integrity: sha512-OBwBN9AL4dqmETlpS2zasx+vTeWclWzkblfZk7KTA5j3jeOONz/tRCnZomUyvNg83wL5Zv9Ss6HMJXAgL8R2Yg==}
     engines: {node: '>=16 || 14 >=14.17'}
 
-  minipass@7.1.2:
-    resolution: {integrity: sha512-qOOzS1cBTWYF4BH8fVePDBOO9iptMnGUEZwNc/cMWnTV2nVLZ7VoNWEPHkYczZA0pdoA7dl6e7FL659nX9S2aw==}
+  minipass@7.1.3:
+    resolution: {integrity: sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A==}
     engines: {node: '>=16 || 14 >=14.17'}
 
   mkdirp@0.3.0:
@@ -964,8 +974,8 @@ packages:
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
     hasBin: true
 
-  next@16.6.0-canary.9:
-    resolution: {integrity: sha512-csJFuT165gTtaYoKXo0KxsfDqV4KTuJA0DMZ/847Hy/veGTy5fxTMsGXujVopf+TK4ErfhqJuM/+akBUe+hGCA==}
+  next@16.6.0-canary.28:
+    resolution: {integrity: sha512-zN+4H/d9vlU1aFuPUlWpLx2yhls/2VEQRr0xVwv8Y6uo1dG3wK2OLhkcYu8nTavHsCbNPIclnntq4NUZ7ba1QQ==}
     engines: {node: '>=20.9.0'}
     hasBin: true
     peerDependencies:
@@ -1009,8 +1019,8 @@ packages:
     resolution: {integrity: sha512-X0jWUcAlxORhOqqBREgPMgnshB7ZGYszBNspP+tS9hPD3l13CdaXcHbgImoHUHlrvGx/7AvFEkTRhAGYh+jzjQ==}
     deprecated: use oniguruma-to-es instead
 
-  package-json-from-dist@1.0.0:
-    resolution: {integrity: sha512-dATvCeZN/8wQsGywez1mzHtTlP22H8OEfPrVMLNr4/eGa+ijtLn/6M5f0dY8UKNrC2O9UCU6SSoG3qRKnt7STw==}
+  package-json-from-dist@1.0.1:
+    resolution: {integrity: sha512-UEZIS3/by4OC8vL3P2dTXRETpebLI2NiI5vIrjaD/5UtrkFX/tNbwjTSRAGC/+7CAo2pIcBaRgWmcBBHcsaCIw==}
 
   path-key@3.1.1:
     resolution: {integrity: sha512-ojmeN0qd+y0jszEtoY48r0Peq5dwMEkIlCOu6Q5f41lfkswXuKtYrhgoTpLnyIcHm24Uhqx+5Tqm2InSwLhE6Q==}
@@ -1023,9 +1033,9 @@ packages:
     resolution: {integrity: sha512-Xa4Nw17FS9ApQFJ9umLiJS4orGjm7ZzwUrwamcGQuHSzDyth9boKDaycYdDcZDuqYATXw4HFXgaqWTctW/v1HA==}
     engines: {node: '>=16 || 14 >=14.18'}
 
-  path-scurry@2.0.0:
-    resolution: {integrity: sha512-ypGJsmGtdXUOeM5u93TyeIEfEhM6s+ljAhrk5vAvSx8uyY/02OvrZnA0YNGUrPXfpJMgI1ODd3nwz8Npx4O4cg==}
-    engines: {node: 20 || >=22}
+  path-scurry@2.0.2:
+    resolution: {integrity: sha512-3O/iVVsJAPsOnpwWIeD+d6z/7PmqApyQePUtCndjatj/9I5LylHvt5qluFaBT3I5h3r1ejfR056c+FCv+NnNXg==}
+    engines: {node: 18 || 20 || >=22}
 
   picocolors@1.1.0:
     resolution: {integrity: sha512-TQ92mBOW0l3LeMeyLV6mzy/kWr8lkd/hp3mTg7wYK7zJhuBStmGMBG0BdeDZS/dZx1IukaX6Bk11zcln25o1Aw==}
@@ -1595,6 +1605,8 @@ snapshots:
       wrap-ansi: 8.1.0
       wrap-ansi-cjs: wrap-ansi@7.0.0
 
+  '@isaacs/cliui@9.0.0': {}
+
   '@jridgewell/gen-mapping@0.3.3':
     dependencies:
       '@jridgewell/set-array': 1.1.2
@@ -1617,7 +1629,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.1
       '@jridgewell/sourcemap-codec': 1.4.15
 
-  '@next/env@16.6.0-canary.9': {}
+  '@next/env@16.6.0-canary.28': {}
 
   '@next/safe-image-optimization-darwin-arm64@0.0.5':
     optional: true
@@ -1666,33 +1678,33 @@ snapshots:
       '@next/safe-image-optimization-win32-arm64-msvc': 0.0.5
       '@next/safe-image-optimization-win32-x64-msvc': 0.0.5
 
-  '@next/swc-darwin-arm64@16.6.0-canary.9':
+  '@next/swc-darwin-arm64@16.6.0-canary.28':
     optional: true
 
-  '@next/swc-darwin-x64@16.6.0-canary.9':
+  '@next/swc-darwin-x64@16.6.0-canary.28':
     optional: true
 
-  '@next/swc-linux-arm64-gnu@16.6.0-canary.9':
+  '@next/swc-linux-arm64-gnu@16.6.0-canary.28':
     optional: true
 
-  '@next/swc-linux-arm64-musl@16.6.0-canary.9':
+  '@next/swc-linux-arm64-musl@16.6.0-canary.28':
     optional: true
 
-  '@next/swc-linux-x64-gnu@16.6.0-canary.9':
+  '@next/swc-linux-x64-gnu@16.6.0-canary.28':
     optional: true
 
-  '@next/swc-linux-x64-musl@16.6.0-canary.9':
+  '@next/swc-linux-x64-musl@16.6.0-canary.28':
     optional: true
 
-  '@next/swc-win32-arm64-msvc@16.6.0-canary.9':
+  '@next/swc-win32-arm64-msvc@16.6.0-canary.28':
     optional: true
 
-  '@next/swc-win32-x64-msvc@16.6.0-canary.9':
+  '@next/swc-win32-x64-msvc@16.6.0-canary.28':
     optional: true
 
-  '@next/third-parties@15.5.29(next@16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
+  '@next/third-parties@15.5.29(next@16.6.0-canary.28(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
     dependencies:
-      next: 16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      next: 16.6.0-canary.28(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
       third-party-capital: 1.0.20
 
@@ -1857,13 +1869,19 @@ snapshots:
 
   balanced-match@1.0.2: {}
 
+  balanced-match@4.0.4: {}
+
   baseline-browser-mapping@2.11.22: {}
 
   binary-extensions@2.2.0: {}
 
-  brace-expansion@2.0.1:
+  brace-expansion@2.1.8:
     dependencies:
       balanced-match: 1.0.2
+
+  brace-expansion@5.1.6:
+    dependencies:
+      balanced-match: 4.0.4
 
   braces@3.0.2:
     dependencies:
@@ -1919,7 +1937,7 @@ snapshots:
 
   create-require@1.1.1: {}
 
-  cross-spawn@7.0.3:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -1974,9 +1992,9 @@ snapshots:
     dependencies:
       to-regex-range: 5.0.1
 
-  foreground-child@3.1.1:
+  foreground-child@3.3.1:
     dependencies:
-      cross-spawn: 7.0.3
+      cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
   fraction.js@5.3.4: {}
@@ -1994,23 +2012,23 @@ snapshots:
     dependencies:
       is-glob: 4.0.3
 
-  glob@10.4.5:
+  glob@10.5.0:
     dependencies:
-      foreground-child: 3.1.1
-      jackspeak: 3.1.2
-      minimatch: 9.0.4
-      minipass: 7.1.2
-      package-json-from-dist: 1.0.0
+      foreground-child: 3.3.1
+      jackspeak: 3.4.3
+      minimatch: 9.0.9
+      minipass: 7.1.3
+      package-json-from-dist: 1.0.1
       path-scurry: 1.11.1
 
-  glob@11.0.0:
+  glob@11.1.0:
     dependencies:
-      foreground-child: 3.1.1
-      jackspeak: 4.0.2
-      minimatch: 10.0.1
-      minipass: 7.1.2
-      package-json-from-dist: 1.0.0
-      path-scurry: 2.0.0
+      foreground-child: 3.3.1
+      jackspeak: 4.2.3
+      minimatch: 10.2.6
+      minipass: 7.1.3
+      package-json-from-dist: 1.0.1
+      path-scurry: 2.0.2
 
   hasown@2.0.0:
     dependencies:
@@ -2110,15 +2128,15 @@ snapshots:
 
   isexe@2.0.0: {}
 
-  jackspeak@3.1.2:
+  jackspeak@3.4.3:
     dependencies:
       '@isaacs/cliui': 8.0.2
     optionalDependencies:
       '@pkgjs/parseargs': 0.11.0
 
-  jackspeak@4.0.2:
+  jackspeak@4.2.3:
     dependencies:
-      '@isaacs/cliui': 8.0.2
+      '@isaacs/cliui': 9.0.0
 
   jiti@1.21.7: {}
 
@@ -2132,9 +2150,9 @@ snapshots:
     dependencies:
       js-tokens: 4.0.0
 
-  lru-cache@10.2.0: {}
+  lru-cache@10.4.3: {}
 
-  lru-cache@11.0.1: {}
+  lru-cache@11.6.4: {}
 
   make-error@1.3.6: {}
 
@@ -2178,15 +2196,15 @@ snapshots:
       braces: 3.0.3
       picomatch: 2.3.1
 
-  minimatch@10.0.1:
+  minimatch@10.2.6:
     dependencies:
-      brace-expansion: 2.0.1
+      brace-expansion: 5.1.6
 
-  minimatch@9.0.4:
+  minimatch@9.0.9:
     dependencies:
-      brace-expansion: 2.0.1
+      brace-expansion: 2.1.8
 
-  minipass@7.1.2: {}
+  minipass@7.1.3: {}
 
   mkdirp@0.3.0: {}
 
@@ -2200,9 +2218,9 @@ snapshots:
 
   nanoid@3.3.7: {}
 
-  next@16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  next@16.6.0-canary.28(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
-      '@next/env': 16.6.0-canary.9
+      '@next/env': 16.6.0-canary.28
       '@next/safe-image-optimization': 0.0.5
       '@swc/helpers': 0.5.24
       baseline-browser-mapping: 2.11.22
@@ -2212,14 +2230,14 @@ snapshots:
       react-dom: 18.3.1(react@18.3.1)
       styled-jsx: 5.1.6(react@18.3.1)
     optionalDependencies:
-      '@next/swc-darwin-arm64': 16.6.0-canary.9
-      '@next/swc-darwin-x64': 16.6.0-canary.9
-      '@next/swc-linux-arm64-gnu': 16.6.0-canary.9
-      '@next/swc-linux-arm64-musl': 16.6.0-canary.9
-      '@next/swc-linux-x64-gnu': 16.6.0-canary.9
-      '@next/swc-linux-x64-musl': 16.6.0-canary.9
-      '@next/swc-win32-arm64-msvc': 16.6.0-canary.9
-      '@next/swc-win32-x64-msvc': 16.6.0-canary.9
+      '@next/swc-darwin-arm64': 16.6.0-canary.28
+      '@next/swc-darwin-x64': 16.6.0-canary.28
+      '@next/swc-linux-arm64-gnu': 16.6.0-canary.28
+      '@next/swc-linux-arm64-musl': 16.6.0-canary.28
+      '@next/swc-linux-x64-gnu': 16.6.0-canary.28
+      '@next/swc-linux-x64-musl': 16.6.0-canary.28
+      '@next/swc-win32-arm64-msvc': 16.6.0-canary.28
+      '@next/swc-win32-x64-msvc': 16.6.0-canary.28
       sharp: 0.35.6(@types/node@22.20.7)
     transitivePeerDependencies:
       - '@babel/core'
@@ -2243,7 +2261,7 @@ snapshots:
     dependencies:
       regex: 4.3.3
 
-  package-json-from-dist@1.0.0: {}
+  package-json-from-dist@1.0.1: {}
 
   path-key@3.1.1: {}
 
@@ -2251,13 +2269,13 @@ snapshots:
 
   path-scurry@1.11.1:
     dependencies:
-      lru-cache: 10.2.0
-      minipass: 7.1.2
+      lru-cache: 10.4.3
+      minipass: 7.1.3
 
-  path-scurry@2.0.0:
+  path-scurry@2.0.2:
     dependencies:
-      lru-cache: 11.0.1
-      minipass: 7.1.2
+      lru-cache: 11.6.4
+      minipass: 7.1.3
 
   picocolors@1.1.0: {}
 
@@ -2336,9 +2354,9 @@ snapshots:
       react: 18.3.1
       use-sync-external-store: 1.2.0(react@18.3.1)
 
-  react-instantsearch-nextjs@0.3.21(next@16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-instantsearch@7.55.1(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)):
+  react-instantsearch-nextjs@0.3.21(next@16.6.0-canary.28(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-instantsearch@7.55.1(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)):
     dependencies:
-      next: 16.6.0-canary.9(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      next: 16.6.0-canary.28(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-instantsearch: 7.55.1(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
 
   react-instantsearch@7.55.1(algoliasearch@4.24.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
@@ -2477,7 +2495,7 @@ snapshots:
     dependencies:
       '@jridgewell/gen-mapping': 0.3.3
       commander: 4.1.1
-      glob: 10.4.5
+      glob: 10.5.0
       lines-and-columns: 1.2.4
       mz: 2.7.0
       pirates: 4.0.6
